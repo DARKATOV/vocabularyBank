@@ -1,0 +1,24 @@
+{
+  "name": "palabras-del-dia",
+  "version": "2.0.0",
+  "private": true,
+  "description": "Word of the day for languages and developer tools",
+  "type": "module",
+  "scripts": {
+    "start": "node tests/serve.js",
+    "today": "node cli.js",
+    "lint": "eslint .",
+    "test": "node --test \"tests/unit/*.test.js\"",
+    "test:e2e": "playwright test"
+  },
+  "devDependencies": {
+    "@eslint/js": "^10.0.1",
+    "@playwright/test": "^1.65.2",
+    "eslint": "^10.16.0",
+    "globals": "^17.15.0"
+  },
+  "engines": {
+    "node": ">=22"
+  },
+  "license": "MIT"
+}
