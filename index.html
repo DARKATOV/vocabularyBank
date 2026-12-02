@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Una palabra al día de inglés, terminal, Git, JavaScript, HTML e informática, con su significado en español.">
+  <meta name="theme-color" content="#0e0e10">
+  <title>Palabras del día</title>
+  <link rel="icon" href="icon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="styles.css">
+  <script type="module" src="src/main.js"></script>
+</head>
+<body>
+  <header class="wrap head">
+    <p class="eyebrow">Vocabulario</p>
+    <h1>Palabras del día</h1>
+    <p class="muted"><span id="today"></span> · <span id="summary" aria-live="polite"></span></p>
+  </header>
+  <main class="wrap">
+    <div id="cards" class="cards"></div>
+  </main>
+  <footer class="wrap foot">
+    <button type="button" id="reset" class="link">Reiniciar progreso</button> ·
+    Hecho por <a href="https://atoperez.dev">Ato Pérez</a> ·
+    <a href="https://github.com/DARKATOV/vocabularyBank">Código</a>
+  </footer>
+</body>
+</html>
